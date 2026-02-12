@@ -1,0 +1,136 @@
+body {
+  margin: 0;
+  font-family: sans-serif;
+  background: #f4f4f4;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+h1 {
+  margin-top: 20px;
+}
+
+#topBar {
+  width: 100%;
+  display: flex;
+  justify-content: flex-start;
+  padding: 10px 30px;
+}
+
+#coinsDisplay {
+  font-size: 22px;
+  font-weight: bold;
+}
+
+#creator {
+  margin: 20px;
+}
+
+input {
+  padding: 8px;
+  margin: 5px;
+}
+
+.btn {
+  padding: 8px 16px;
+  background: #fff;
+  border: 2px solid #666;
+  border-radius: 6px;
+  cursor: pointer;
+  transition: 0.3s;
+}
+.btn:hover {
+  background: #666;
+  color: white;
+}
+.danger {
+  border-color: #aa0000;
+}
+
+#cages {
+  display: flex;
+  gap: 40px;
+  margin: 20px;
+}
+
+.cage {
+  width: 380px;
+  height: 420px;
+  border: 4px solid #666;
+  border-radius: 12px;
+  position: relative;
+  background: white;
+  overflow: hidden;
+}
+
+.locked {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  font-weight: bold;
+  font-size: 18px;
+  background: #ddd;
+  cursor: pointer;
+}
+
+.animal {
+  width: 75px;
+  height: 75px;
+  position: absolute;
+  cursor: grab;
+  user-select: none;
+  transition: transform 0.2s;
+}
+
+.animal img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  border-radius: 10px;
+}
+
+.dragging {
+  transform: scale(1.25);
+  z-index: 9999;
+  cursor: grabbing;
+}
+
+.coinDrop {
+  position: absolute;
+  font-size: 16px;
+  animation: floatUp 1s ease forwards;
+}
+
+@keyframes floatUp {
+  0% {
+    opacity: 1;
+    transform: translateY(0);
+  }
+  100% {
+    opacity: 0;
+    transform: translateY(-40px);
+  }
+}
+
+/* ===== PANEL MEJORAS ===== */
+
+#upgradePanel {
+  width: 80%;
+  max-width: 800px;
+  margin-top: 20px;
+  padding: 20px;
+  background: white;
+  border-radius: 10px;
+  border: 2px solid #ccc;
+}
+
+.speciesCard {
+  border-bottom: 1px solid #ddd;
+  padding: 10px 0;
+}
+
+.upBtn {
+  margin-left: 10px;
+  padding: 5px 10px;
+}

@@ -1,0 +1,37 @@
+<!doctype html>
+<html lang="es">
+  <head>
+    <meta charset="UTF-8" />
+    <title>Zoo Idle Pro</title>
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <h1>🐾 Zoo Idle Pro</h1>
+
+    <div id="topBar">
+      <div id="coinsDisplay">💰 0</div>
+    </div>
+
+    <div id="creator">
+      <input id="animalName" placeholder="Nombre especie" />
+      <input id="animalImg" placeholder="Link imagen" />
+      <button class="btn" id="createBtn">Crear Animal</button>
+      <button class="btn danger" id="resetBtn">Reset</button>
+    </div>
+
+    <div id="cages">
+      <div class="cage" id="cage1"></div>
+
+      <div class="cage locked" id="cage2">🔒 Desbloquear (100)</div>
+
+      <div class="cage locked" id="cage3">🔒 Desbloquear (400)</div>
+    </div>
+
+    <div id="upgradePanel">
+      <h2>📈 Mejoras</h2>
+      <div id="speciesList"></div>
+    </div>
+
+    <script src="script.js"></script>
+  </body>
+</html>
